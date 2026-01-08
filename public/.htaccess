@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# non-www to www
+RewriteCond %{HTTP_HOST} ^renaatusvaram\.com [NC]
+RewriteRule ^(.*)$ https://www.renaatusvaram.com/$1 [L,R=301]
+
+# index.html to home
+RewriteRule ^index\.html$ https://www.renaatusvaram.com/ [L,R=301]
+
+# 404 to home
+ErrorDocument 404 https://www.renaatusvaram.com/
