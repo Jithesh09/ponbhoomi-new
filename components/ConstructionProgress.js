@@ -8,10 +8,10 @@ const ConstructionProgress = () => {
 
   // Image slider state
   const images = [
-    '/progress/progress3.webp',
-    '/progress/progress4.png',
-    // '/progress/progress1.webp',
-    '/progress/progress2.webp',
+    '/progress/progress1.jpeg',
+    '/progress/progress2.jpeg',
+    '/progress/progress3.jpeg',
+    '/progress/progress4.jpeg',
   ];
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 

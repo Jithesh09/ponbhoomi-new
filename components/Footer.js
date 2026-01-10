@@ -5,23 +5,29 @@ const Footer = () => {
   const [isPrivacyPolicyOpen, setIsPrivacyPolicyOpen] = useState(false);
 
   return (
-    <footer id='contact' className="relative bg-luxury-dark text-white pt-0 pb-20 sm:pb-24 overflow-hidden">
+    <footer
+      id="contact"
+      className="relative bg-luxury-dark text-white pt-0 pb-20 sm:pb-24 overflow-hidden"
+    >
       {/* Decorative Graphics */}
       <div className="absolute top-0 left-0 w-64 h-64 bg-luxury-gold/5 rounded-full blur-3xl"></div>
       <div className="absolute bottom-0 right-0 w-64 h-64 bg-luxury-gold/5 rounded-full blur-3xl"></div>
       <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-luxury-gold/3 rounded-full blur-3xl"></div>
-      
+
       {/* Geometric Graphics */}
       <div className="absolute top-8 right-8 w-24 h-24 border border-luxury-gold/10 rounded-full"></div>
       <div className="absolute bottom-8 left-8 w-16 h-16 border border-luxury-gold/10 rotate-45"></div>
       <div className="absolute top-1/3 right-1/4 w-12 h-12 bg-luxury-gold/5 rounded-lg rotate-12"></div>
       <div className="absolute bottom-1/3 left-1/4 w-10 h-10 bg-luxury-gold/5 rounded-full"></div>
-      
+
       {/* Subtle Pattern Overlay */}
       <div className="absolute inset-0 opacity-[0.02]">
-        <div className="absolute inset-0" style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
-        }}></div>
+        <div
+          className="absolute inset-0"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+          }}
+        ></div>
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10">
@@ -31,84 +37,59 @@ const Footer = () => {
             <div className="space-y-4">
               {/* Corporate Office */}
               <div>
-                <p className="text-xs font-semibold brown-color mb-1 uppercase tracking-wide">
-                  CORPORATE OFFICE
+                <p className="text-xs font-semibold black-color mb-1 uppercase tracking-wide">
+                  About Gp Homes
                 </p>
                 <p className="text-sm text-gray-300">
-                  Renaatus Projects Pvt Ltd.
-                </p>
-                <p className="text-sm text-gray-300">
-                  139/2, 2nd Floor, Kodambakkam High Road
-                </p>
-                <p className="text-sm text-gray-300">
-                  Nungambakkam, Chennai - 600034
-                </p>
+                  At GP Homes, our legacy is built on trust, quality, and timely
+                  delivery. With over 2000 happy families residing in 200+
+                  thoughtfully crafted homes, we have consistently upheld our
+                  promise of on-time handovers, solidifying our reputation as
+                  one of Chennai’s leading real estate developers.
+                </p>                                                                                                                                                                                                                       
               </div>
 
               {/* Head Office */}
-              <div>
-                <p className="text-xs font-semibold brown-color mb-1 uppercase tracking-wide">
-                  HEAD OFFICE
-                </p>
-                <p className="text-sm text-gray-300">
-                  Renaatus Procon Pvt Ltd. (Renacon)
-                </p>
-                <p className="text-sm text-gray-300">
-                  No. 156, Mullamparappu
-                </p>
-                <p className="text-sm text-gray-300">
-                  Erode, Tamilnadu - 638115
-                </p>
-              </div>
-
-              {/* Site Office */}
-              <div>
-                <p className="text-xs font-semibold brown-color mb-1 uppercase tracking-wide">
-                  SITE OFFICE
-                </p>
-                <p className="text-sm text-gray-300">
-                  Renaatus Realty
-                </p>
-                <p className="text-sm text-gray-300">
-                  #32 Palakaatu Thottam Road
-                </p>
-                <p className="text-sm text-gray-300">
-                  Ratnagiri Nagar, Vilankurichi
-                </p>
-                <p className="text-sm text-gray-300">
-                  Coimbatore - 641035
-                </p>
-              </div>
             </div>
           </div>
 
           {/* Contact Info */}
           <div className="relative z-10">
-            <h3 className="text-base sm:text-lg font-serif brown-color mb-4">
+            <h3 className="text-base sm:text-lg font-serif black-color mb-4">
               Contact Us
             </h3>
             <div className="space-y-2">
               <p className="text-sm text-gray-300">
-                <span className="font-semibold">Phone:</span>{' '}
-                <a href="tel:+919500444222" className="hover:brown-color transition-colors">
-                  +91 9500444222
+                <span className="font-semibold">Phone:</span>{" "}
+                <a
+                  href="tel:+919500444222"
+                  className="hover:brown-color transition-colors"
+                >
+                  +91 9344481444 , +91 6384003003
                 </a>
               </p>
               <p className="text-sm text-gray-300">
-                <span className="font-semibold">Email:</span>{' '}
-                <a href="mailto:sales@renaatusvaram.com" className="hover:brown-color transition-colors">
+                <span className="font-semibold">Email:</span>{" "}
+                <a
+                  href="mailto:sales@renaatusvaram.com"
+                  className="hover:brown-color transition-colors"
+                >
                   sales@renaatusvaram.com
                 </a>
               </p>
-              <p className="text-sm text-gray-300 mt-4" style={{textAlign: 'left'}}>
-                <span className="font-semibold">RERA Number:</span>&nbsp;TN/11/BUILDING/0202/2025
+              <p
+                className="text-sm text-gray-300 mt-4"
+                style={{ textAlign: "left" }}
+              >
+                <span className="font-semibold">RERA Number:</span>
+                &nbsp;TN/11/BUILDING/0202/2025
               </p>
             </div>
           </div>
 
           {/* Navigation Links */}
           <div className="relative z-10">
-            <h3 className="text-base sm:text-lg font-serif brown-color mb-4">
+            <h3 className="text-base sm:text-lg font-serif black-color mb-4">
               Quick Links
             </h3>
             <nav className="grid grid-cols-2 gap-2 sm:gap-3">
@@ -218,7 +199,7 @@ const Footer = () => {
         <div className="relative z-10 border-t border-gray-700/50 pt-6 pb-2 text-center">
           <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
             <p className="text-xs sm:text-sm text-gray-400 font-sans">
-              Copyright © Renaatus Realty (India) 2025. All Rights Reserved.
+              Copyright © GP Homes (India) 2026. All Rights Reserved.
             </p>
             <span className="hidden sm:inline text-gray-600">|</span>
             <button

@@ -5,11 +5,11 @@ const LocationSection = () => {
   const [isDistanceCalculatorOpen, setIsDistanceCalculatorOpen] = useState(false);
   const [hoveredIndex, setHoveredIndex] = useState(null); // Track hovered item
   const locationPoints = [
-    { icon: '/icons/flight.png', text: '20 mins – Coimbatore International Airport', highlight: true },
-    { icon: '/icons/archi2.png', text: '10 mins – KMCH' },
-    { icon: '/icons/villa.png', text: '15 mins – Codissia & TIDEL Park, SVB Tech' },
-    { icon: '/icons/hat.png', text: '15 mins – PSG Tech, GRD, KGISL' },
-    { icon: '/icons/car.png', text: '5 mins – Kalapatti Main Road' },
+    { icon: '/icons/flight.png', text: '20 mins – Sevvapet railway station', highlight: true },
+    { icon: '/icons/archi2.png', text: '10 mins – Saviour Hospital' },
+    { icon: '/icons/villa.png', text: '15 mins – Rakki Cinemas' },
+    { icon: '/icons/hat.png', text: '15 mins – Government Medical College' },
+    { icon: '/icons/car.png', text: '5 mins – Outer ring road' },
   ];
 
   return (
@@ -68,7 +68,7 @@ const LocationSection = () => {
           <div className="lg:col-span-2 flex">
             <div className="relative w-full h-full min-h-[320px] sm:min-h-[360px] lg:min-h-[400px] rounded-xl overflow-hidden shadow-2xl border border-white/50">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.5!2d77.0!3d11.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDAwJzAwLjAiTiA3N8KwMDAnMDAuMCJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7386.460430857815!2d79.9605137!3d13.1320595!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a528f0075944e57%3A0xa060de56c366f3d5!2sGP%20HOMES%20PON%20BHOOMI!5e1!3m2!1sen!2sin!4v1767853089832!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}

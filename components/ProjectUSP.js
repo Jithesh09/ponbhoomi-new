@@ -5,25 +5,30 @@ const ProjectUSP = () => {
   const sectionRef = useRef(null);
   const usps = [
     {
-      title: 'Luxury Way of Living',
-      description: 'Step into a new era of opulent living. We\'ve transformed the vast space, unparalleled privacy, and tranquil hush of an apartment into something extraordinary. Our innovative architecture slashes shared walls, crafting each residence as your exclusive sky-high retreat.',
+      title: 'On-time Delivery',
+      description: 'We are industry pioneers known for our timely possession and on-time handovers. When it comes to precise project delivery, it has to be a GP Homes project.',
       icon: '/icons/build.png',
+    
     },
     {
-      title: 'Modern in Form. Traditional at Heart.',
-      description: 'At Renaatus Varam, we believe a home should be a reflection of your values. Our contemporary architectural design features sleek lines and a sophisticated urban presence, beautifully complemented by a deep respect for tradition. Each residence is thoughtfully crafted in harmony with Vastu principles.',
+      title: 'Accessibility',
+      description: 'Our projects are strategically located to keep you close to commercial hubs, educational institutions, and healthcare facilities, ensuring seamless accessibility to everything you need.',
       icon: '/icons/modern.png',
+      
     },
     {
-      title: 'Smart Living, Built In.',
-      description: 'Experience a home that\'s as intelligent as it is beautiful. With integrated technology for your safety and convenience, we ensure your home is not just a place to live, but a smarter, safer, and more connected space for you and your family.',
+      title: 'Affordable Price',
+      description: 'Real estate is one of life’s most valuable investments, and we make it our priority to offer you the safest, most affordable investment of a lifetime.',
       icon: '/icons/bulb.png',
     },
+    
     {
-      title: 'Finish That Feels Like Luxury.',
-      description: 'At Renaatus Varam, luxury is in the details. It\'s the elegant fittings that feel solid and timeless, the statement tile accents that add artistry to your space, and the wide-format windows that flood your home with natural light and frame breathtaking views.',
+      title: 'Quality',
+      description: 'From day one, we\'ve ensured that only the finest construction materials are used to create homes designed to be a lasting legacy.',
       icon: '/icons/finish-icon.png',
     },
+
+  
   ];
 
   const uspImages = [

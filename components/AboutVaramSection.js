@@ -91,24 +91,32 @@ const AboutVaramSection = () => {
             {/* Left Side - Content */}
             <div className="space-y-4">
               <div className="inline-block">
-                <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif text-luxury-brown mt-1">
-                  Renaatus Varam
-                </h2>
-                <h1 className="text-xs sm:text-sm font-semibold brown-color uppercase tracking-widest block">
-                  Premium Apartments for Sale in Coimbatore
+                <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif text-luxury-brown mt-1">
+                  Plots in Pattabiram, Chennai GP PonBhoomi
                 </h1>
+                {/* <h1 className="text-xs sm:text-sm font-semibold brown-color uppercase tracking-widest block">
+                  Premium Apartments for Sale in Coimbatore
+                </h1> */}
               </div>
 
               <div className="space-y-3 text-gray-700">
                 <p className="text-base leading-relaxed">
-                  <strong className="text-luxury-brown">Renaatus Varam</strong>{" "}
-                  is a premium residential project located in the heart of
-                  Kalapatti, Coimbatore. This thoughtfully designed development
-                  brings together the best of modern living with traditional
-                  values.
+                  Strategically located on the
+                  <strong className="text-luxury-brown">
+                    Chennai-Tiruvallur Highway (near Avadi), PonBhoomi
+                  </strong>{" "}
+                  offers{" "}
+                  <strong className="text-luxury-brown">
+                    207 premium villa plots ranging from 450 to 3,758 sq. ft
+                  </strong>{" "}
+                  . This well-connected residential community provides seamless
+                  access to key locations in Avadi, ensuring convenience and
+                  modern living. With shopping malls, movie theatres, schools,
+                  and hospitals nearby, PonBhoomi is an ideal choice for
+                  homeowners and investors alike.
                 </p>
 
-                <p className="text-base leading-relaxed">
+                {/* <p className="text-base leading-relaxed">
                   Strategically positioned just{" "}
                   <strong className="text-luxury-brown">
                     20 minutes from Coimbatore International Airport
@@ -121,7 +129,7 @@ const AboutVaramSection = () => {
                   Every home at Varam is crafted with attention to detail,
                   ensuring Vastu compliance, premium finishes, and a lifestyle
                   enriched with 40+ world-class amenities.
-                </p>
+                </p> */}
               </div>
 
               {/* Key Highlights - Mobile: Below Paragraph */}
@@ -142,14 +150,14 @@ const AboutVaramSection = () => {
             <div className="relative">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <video
-                  className="w-full h-[350px] sm:h-[400px] object-cover"
-                  src="/video/video.mp4"
+                  className="w-full h-[350px] sm:h-[400px] object-fit"
+                  src="/video/ponbhoomimp4.mp4"
                   autoPlay
                   muted
                   loop
                   playsInline
                   onError={(e) => {
-                    e.currentTarget.src = "/video/video.mp4";
+                    e.currentTarget.src = "/video/ponbhoomimp4.mp4";
                   }}
                 />
               </div>
